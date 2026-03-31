@@ -1,0 +1,58 @@
+{
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "schemes": "Schemes",
+    "recommendations": "Recommendations",
+    "budgetInsights": "Budget Insights",
+    "logout": "Log out"
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {{name}}",
+    "subtitle": "Here's your financial and policy overview for today.",
+    "eligibleCount": "Eligible Schemes",
+    "newThisBudget": "+2 new this Budget",
+    "totalBenefit": "Est. Total Benefits",
+    "maxPossible": "Maximum possible value",
+    "actionReq": "Action Required",
+    "updateKyC": "Update KYC documents",
+    "topSchemes": "Top Recommended Schemes",
+    "viewAll": "View all",
+    "checkRecs": "Check the Recommendations tab to see personalized matches based on your profile.",
+    "goRecs": "Go to Recommendations",
+    "aiInsightsTitle": "AI Budget Decoding",
+    "aiInsightsDesc": "We've analyzed the latest Union Budget against your profile. Find out exactly how new tax slabs and policies affect your wallet.",
+    "readAi": "Read AI Analysis"
+  },
+  "schemes": {
+    "title": "All Schemes",
+    "subtitle": "Browse and filter available government policies.",
+    "filter": "Filter",
+    "benefit": "Benefit:",
+    "apply": "Apply Official"
+  },
+  "recommendations": {
+    "title": "Personalized for You",
+    "subtitle": "Based on your profile (Age: {{age}}, Salary: ₹{{salary}}, {{occupation}}), our Eligibility Engine matched you with these schemes.",
+    "noSchemes": "No schemes matched your profile currently.",
+    "maxBenefit": "Max Benefit",
+    "checkEligibility": "Check Eligibility & Apply"
+  },
+  "insights": {
+    "title": "AI Budget Decoder",
+    "subtitle": "Find out how the latest budget updates specifically impact you.",
+    "analyzing": "Analyzing Budget Documents...",
+    "analyzingDesc": "Our AI is reading through the latest union budget and matching new schemes against your profile details.",
+    "impactReport": "Personalized Impact Report",
+    "generatedFor": "Generated specifically for {{name}} based on current FY data.",
+    "newlyUpdated": "Newly Updated Schemes Appliable to You",
+    "benefit": "Benefit:",
+    "noNewSchemes": "No new schemes dynamically identified in this budget cycle for your profile."
+  },
+  "chatbot": {
+    "title": "Budget AI Advisor",
+    "placeholder": "Ask about policies, your budget, or earlier years...",
+    "openLabel": "Chat with AI",
+    "closeLabel": "Close chat",
+    "sending": "Thinking..."
+  }
+}
